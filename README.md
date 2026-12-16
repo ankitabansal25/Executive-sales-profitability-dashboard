@@ -1,7 +1,7 @@
 # Executive Sales and Profitability Dashboard
 
 ## Project Overview
-This project focuses on analysing sales performance and profitability through an interactive Excel dashboard. It presents key business insights in a clear and visual format to support data-driven decision-making.
+This project analyses sales performance and profitability through an interactive Excel dashboard. It presents key business insights in a clear and visual format to support data-driven decision-making.
 
 ## Project Objectives
 - Analyse overall sales and profitability.
@@ -40,6 +40,10 @@ This project focuses on analysing sales performance and profitability through an
 Through this project, I practised data analysis, KPI reporting, dashboard creation, and presenting business insights using Excel.
 
 ## Author
-Created as part of my learning journey in Data Analytics.
+Created as part of my data analytics learning journey.
+
+## Dashboard Preview
+
+![Executive Sales Dashboard](Screenshots/dashboard_preview.png)
 
 **Feedback and suggestions are welcome!**
