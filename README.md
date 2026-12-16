@@ -42,8 +42,4 @@ Through this project, I practised data analysis, KPI reporting, dashboard creati
 ## Author
 Created as part of my data analytics learning journey.
 
-## Dashboard Preview
-
-![Executive Sales Dashboard](Executive-Sales-and-Profitability-Dashboard/Screenshots/dashboard_preview.png)
-
 **Feedback and suggestions are welcome!**
